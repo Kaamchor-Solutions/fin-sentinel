@@ -193,6 +193,16 @@ Have an idea? [Open an issue](https://github.com/Kaamchor-Solutions/fin-sentinel
 
 PRs are welcome. The bar: `pytest -q` stays green, new behaviour ships with a test, and the README stays honest (no metric without a reproducible command behind it). Good first issues: roadmap items marked v0.2.
 
+## Who builds this
+
+Built by [Kaamchor](https://bekaamchor.com/?utm_source=github&utm_medium=readme&utm_campaign=fin-sentinel),
+a small team that connects the tools a business already uses to AI, with a person keeping the
+final say. If this looks like a problem you have,
+[book a free 30-minute call](https://bekaamchor.com/contact?utm_source=github&utm_medium=readme&utm_campaign=fin-sentinel)
+or write to [hello@bekaamchor.com](mailto:hello@bekaamchor.com).
+More: [demos](https://github.com/Kaamchor-Solutions/demos) ·
+[all Kaamchor repos](https://github.com/Kaamchor-Solutions).
+
 ## 📜 License
 
 [MIT](LICENSE) — use it commercially, fork it, teach with it.
@@ -205,6 +215,6 @@ PRs are welcome. The bar: `pytest -q` stays green, new behaviour ships with a te
 
 🛡️ [fin-sentinel](https://github.com/Kaamchor-Solutions/fin-sentinel) (finance) · 🩺 [patient-noshow-predictor](https://github.com/Kaamchor-Solutions/patient-noshow-predictor) (healthcare) · 🛒 retail · 🚚 logistics · 🏗️ construction · 🏭 manufacturing · ⚡ energy · 🌾 agriculture · 🎓 education · 🧑‍💼 HR · 📋 insurance · 🏠 real estate — *more shipping soon*
 
-*We build AI for real industries. If your organisation needs this kit adapted to your data, [talk to us](https://github.com/Kaamchor-Solutions).*
+*We build AI for real industries. If your organisation needs this kit adapted to your data, [talk to us](https://bekaamchor.com/contact?utm_source=github&utm_medium=readme&utm_campaign=fin-sentinel).*
 
 </div>
